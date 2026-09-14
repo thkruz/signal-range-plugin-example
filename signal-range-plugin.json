@@ -1,0 +1,20 @@
+{
+  "formatVersion": 1,
+  "name": "signal-range-plugin-example",
+  "version": "0.1.0",
+  "description": "An example SignalRange plugin: adds a 4.5 m Ka-band antenna that shows up in every sandbox loadout. Use this repo as a template.",
+  "author": "Theodore Kruczek",
+  "repository": "https://github.com/thkruz/signal-range-plugin-example",
+  "engine": ">=1.1.0 <2.0.0",
+  "plugins": [
+    {
+      "id": "ExamplePlugin",
+      "className": "ExamplePlugin",
+      "entry": "src/plugin.ts",
+      "defaultConfig": { "enabled": true, "order": 500 },
+      "dependencies": []
+    }
+  ],
+  "localesDir": "locales",
+  "provides": { "antennas": ["EXAMPLE_ANTENNA"] }
+}

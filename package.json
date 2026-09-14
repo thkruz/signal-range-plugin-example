@@ -1,0 +1,15 @@
+{
+  "name": "signal-range-plugin-example",
+  "version": "0.1.0",
+  "description": "An example SignalRange plugin: adds a 4.5 m Ka-band antenna that shows up in every sandbox loadout. Use this repo as a template.",
+  "private": true,
+  "type": "module",
+  "keywords": ["signal-range", "signal-range-plugin"],
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

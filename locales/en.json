@@ -1,0 +1,7 @@
+{
+  "plugins": {
+    "ExamplePlugin": {
+      "antennaName": "Example 4.5m Ka-Band"
+    }
+  }
+}
