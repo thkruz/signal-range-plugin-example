@@ -6,12 +6,12 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      # Check out the SignalRange engine at this plugin's minimum supported version.
+      # Check out the SignalRange engine. Its v1.1.0 predates the plugin CLI, so use main.
       - name: Checkout SignalRange
         uses: actions/checkout@v4
         with:
           repository: thkruz/SignalRange
-          ref: v1.1.0
+          ref: main
 
       # Check out this plugin into the engine's external-plugins folder.
       - name: Checkout plugin
