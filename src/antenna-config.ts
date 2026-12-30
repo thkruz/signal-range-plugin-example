@@ -25,7 +25,7 @@ export const antennaConfig: AntennaConfig = {
   polType: 'circular',
   feedLossModel: { a: 0.2, b: 0.1, c: 0.012 },
   kBeamConst: 70,
-  patternModel: 'ITU465',
+  patternModel: 'S465',
   pointingSigma_deg: 0.02,
   elRange_deg: [5, 90],
   azContinuous: false,
